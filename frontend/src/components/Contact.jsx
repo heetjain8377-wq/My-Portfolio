@@ -26,7 +26,7 @@ const Contact = () => {
     try {
       setStatus("Sending message...");
 
-      const response = await fetch("https://my-portfolio-1-imqw.onrender.com/api/contact", {
+      const response = await fetch("https://dev-heet-jain-backend.onrender.com/api/contact", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
