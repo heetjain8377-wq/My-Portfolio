@@ -104,6 +104,12 @@ function Projects() {
 
   const projects = [
     {
+      name: "Realtime Chat App",
+      description: "A real-time chat application built with React, Node.js, and Socket.io. It allows users to join chat rooms, send messages instantly, and see who is online.",
+      liveUrl: "https://realtime-react-chat-app-hj.onrender.com/",
+      image: "/images/chatApp.jpg"
+    },
+    {
       name: "Notes App",
       description: "A full-stack note-taking app with secure user authentication and complete CRUD functionality. Create, edit, and manage your notes with persistent storage and user-specific data.",
       liveUrl: "https://fullstacknotesapp.netlify.app",
