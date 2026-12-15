@@ -104,6 +104,12 @@ function Projects() {
 
   const projects = [
     {
+      name: "KrishiLink",
+      description: "Krishilink helps farmers compare market prices, discover verified buyers and make better selling decisions. KrishiLink is a college hackathon prototype built for SIH 2026 problem statement SIH26132.",
+      liveUrl: "https://krishilink-2.onrender.com/",
+      image: "/images/krishilinkapp.jpg"
+    },
+    {
       name: "Realtime Chat App",
       description: "A real-time chat application built with React, Node.js, and Socket.io. It allows users to join chat rooms, send messages instantly, and see who is online.",
       liveUrl: "https://realtime-react-chat-app-hj.onrender.com/",
